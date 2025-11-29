@@ -5,6 +5,7 @@
 This dashboard provides a complete view of supply chain operations, covering sales, profitability, logistics, customer behavior, and market performance.
 It’s designed for managers and decision-makers who need to track key metrics, identify trends, and address operational challenges.
 The data reflects historical performance and allows filtering by year for trend analysis.
+
 <img width="1732" height="974" alt="Overview Github" src="https://github.com/user-attachments/assets/931c9d00-a422-4817-9641-535b232b0587" />
 
 ### Key Objectives
