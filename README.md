@@ -95,6 +95,7 @@ Here’s what the dashboard reveals across different sections:
 
 -	**Excel** for data cleaning
 -	**Power BI** for visualization
+-	**Tableau** for visualization
 
 ### Limitations
 
