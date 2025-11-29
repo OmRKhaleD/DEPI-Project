@@ -1,0 +1,148 @@
+DimCategory
+
+Category Id (PK)
+
+Category Name
+
+*************
+DimCustomer
+
+Customer Id (PK)
+
+Customer Name
+
+Customer City
+
+Customer Country
+
+Customer Segment
+
+Customer State
+
+Customer Street
+
+Customer Zipcode
+
+*************
+
+DimDate
+
+Date (PK)
+
+Year
+
+Month
+
+Month Name
+
+Quarter
+
+Day of Week
+
+Week of Year
+
+Day Type
+
+*************
+
+DimDepartment
+
+Department Id (PK)
+
+Department Name
+
+*************
+
+DimOrder
+
+Order Id (PK)
+
+Order Status
+
+Shipping Mode
+
+Type
+
+Market
+
+Order City
+
+Order Country
+
+Order Region
+
+Order State
+
+*************
+
+DimProduct
+
+Product Card Id (PK)
+
+Category Id (FK → DimCategory)
+
+Product Name
+
+Product Price
+
+*************
+
+FactSale1
+
+Order Item Id (PK)
+
+Days for shipment (scheduled)
+
+Days for shipping (real)
+
+Late_delivery_risk
+
+Delivery Status
+
+Shipping Date
+
+Order Date (FK → DimDate)
+
+Customer Id (FK → DimCustomer)
+
+Order Id (FK → DimOrder)
+
+Product Card Id (FK → DimProduct)
+
+Department Id (FK → DimDepartment)
+
+Order Item Quantity
+
+Order Item Product Price
+
+Order Item Discount
+
+Order Item Discount Rate
+
+Order Item Total
+
+Order Item Profit Ratio
+
+Order Profit Per Order
+
+Benefit per order
+
+Sales per customer
+
+Sales
+
+*************
+
+🔗 Relationships
+
+FactSale1 → DimOrder (Order Id)
+
+FactSale1 → DimProduct (Product Card Id)
+
+FactSale1 → DimCustomer (Customer Id)
+
+FactSale1 → DimDate (Order Date)
+
+DimProduct → DimCategory (Category Id)
+
+FactSale1 → DimDepartment (Department Id)
